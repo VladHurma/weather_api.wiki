@@ -25,4 +25,4 @@ To run application with working metrix - use following command:
 `env OTEL_EXPORTER_OTLP_ENDPOINT="http://localhost:<YOUR PORT IS HERE>" rails server`
 
 Here you are, everything should work perfectly!
-Now you can reed usage documentation: #TODO
+Now you can reed [usage documentation](https://github.com/VladHurma/weather_api/wiki/API-user-guide).
